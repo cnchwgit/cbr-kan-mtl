@@ -79,6 +79,26 @@ python3 scripts/compare_mtl_vs_single.py \
     --output results/comparison.csv
 ```
 
+## Reproducing the external baseline comparison
+
+The `baselines/` directory reproduces the comparison against DeepBind, DeepSEA,
+DanQ, ChIPMunk V8 and a 5-mer logistic-regression classifier on the identical
+48-TF, 200-bp, 60/20/20 split used in the paper. It includes the baseline code,
+configurations, the 48-TF sequence archive, the fixed split and the expected
+per-TF values.
+
+```bash
+cd baselines
+cat data/48tf_200bp.tar.gz.part-* > data/48tf_200bp.tar.gz
+mkdir -p data/fasta
+tar -xzf data/48tf_200bp.tar.gz -C data/fasta
+conda env create -f environment.yml
+conda activate cbrkan-baselines
+bash run_all.sh
+```
+
+See `baselines/README.md` and `baselines/REPRODUCE.md` for details.
+
 ## Requirements
 
 - Python 3.10+

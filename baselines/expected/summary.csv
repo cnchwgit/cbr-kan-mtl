@@ -1,0 +1,8 @@
+metric,mean
+DanQ,0.9276
+DeepBind,0.9488
+DeepSEA,0.9329
+CBR-KAN (single-task),0.9465
+CBR-KAN-MTL,0.9552
+nonDL_5merSVM_ROC_AUC,0.9171
+chipmunk_ROC_AUC,0.7412

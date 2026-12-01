@@ -1,0 +1,5 @@
+# pip-only alternative; Java 8 is still required for ChIPMunk.
+torch==2.5.1
+numpy==2.4.3
+pandas==3.0.1
+scikit-learn==1.8.0

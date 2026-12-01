@@ -1,0 +1,15 @@
+name: cbrkan-baselines
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12
+  - pytorch=2.5.1
+  - pytorch-cuda=12.1
+  - numpy=2.4.3
+  - pandas=3.0.1
+  - scikit-learn=1.8.0
+  - openjdk=8
+  - pip
